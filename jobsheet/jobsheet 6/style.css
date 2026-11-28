@@ -1,0 +1,111 @@
+.body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f9eefe;
+    color: #420a3a;
+    margin: 0;
+    padding: 20px;
+    align-items:center;
+    font-weight: bold;
+    justify-content: space-between;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.body.dark-theme {
+    background-color: #420a3a;
+    color: #ffabea;
+}
+
+.header {
+    font-family: "Renaissance", serif;
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #311a59;
+    padding-bottom: 15px;
+    text-align: center;
+    transition: border-bottom 0.3s ease;
+}
+
+.body.dark-theme .header {
+    font-family: "Renaissance", serif;
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 15px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.link-box1 {
+    display: inline-block;
+    background-color: #890395;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin: 10px;
+    font-weight: 600;
+    transition: background-color 0,5s ease, color 0,5s ease;
+}
+
+.link-box {
+    display: inline-block;
+    background-color: #e820b6;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin: 10px;
+    font-weight: 60px
+}
+
+.content-box {
+    background-color: #ffffff;
+    color: #420a3a;
+    padding: 24px;
+    margin-bottom: 25px;
+    border: 1px solid #420a3a;
+    border-radius: 20px;
+    box-shadow: 0 10px 6px -1px rgba(0, 0, 0, 0.05);
+}
+table {
+    width: 75%;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    background-color:#ffffff;
+    color: #420a3a;
+    border:1px solid #311a59;
+    padding: 4px 8px;
+    text-align: left;
+}
+
+
+
+table th {
+    background-color:#ffabea
+}
+
+.link {
+    color: #e820b6;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #b8068c;
+}
+
+.toggle-theme {
+    background-color: #420a3a;
+    color: #f9eefe;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.toggle-theme {
+    font-family: "Jetbrains Mono", sans-serif;
+}
